@@ -19,7 +19,7 @@ client = genai.Client(api_key=settings.GOOGLE_GEMINI_API_KEY)
 async_client = client.aio
 
 # Model used
-MODEL_NAME: str = "gemini-2.5-flash-lite"
+MODEL_NAME: str = "gemini-3.5-flash-lite"
 
 # System prompt template
 SYSTEM_CONTEXT = """Generate a concise, easy-to-understand summary and then create
